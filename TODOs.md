@@ -1,7 +1,7 @@
 Welcome to the Web-BFT wiki!
 
 TODOs:
-~- Implement ClientSide ServiceProxy and TOM Sender~
+- ~Implement ClientSide ServiceProxy and TOM Sender~
 - Implement ClientSide CommunicationSystem and Websocket Service
 - Implement Serverside WebsocketHandler
 - Adjust Serverside to accept and establish websocket connections
