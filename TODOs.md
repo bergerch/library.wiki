@@ -18,7 +18,7 @@ TODOs:
 - ~Implement Reconfiguration and view management client side~
 - Implement Client Authentication with MACs
 - Use DNS query for replica discovery
-~
+
 
 Bugs:
 - Client Reconfig does not always work
