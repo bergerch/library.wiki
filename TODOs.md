@@ -18,8 +18,9 @@ TODOs:
 - ~Implement Reconfiguration and view management client side~
 - ~Implement Client Authentication with MACs~
 - Use DNS query for replica discovery
-
+- Refactoring of WebsocketHandler, create own class for JSON Formating Stuff
+- Implement HTTP Alternative to Websockets for the Communication System
 
 Bugs:
 - Client Reconfig does not always work
-- Fix Message parsing of the byte[] content property
+- ~Fix Message parsing of the byte[] content property~
