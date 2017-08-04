@@ -16,11 +16,10 @@ TODOs:
 - ~Adjust serverside to handle web clients and java clients at the same time~
 - ~Implement Validation logic (bft quorum) on the client side~ 
 - ~Implement Reconfiguration and view management client side~
-- Implement Client Authentication with MACs
+- ~Implement Client Authentication with MACs~
 - Use DNS query for replica discovery
 
 
 Bugs:
 - Client Reconfig does not always work
-- Implement clientside queue for application's reply listeners
 - Fix Message parsing of the byte[] content property
